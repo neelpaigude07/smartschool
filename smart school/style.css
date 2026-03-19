@@ -1,0 +1,81 @@
+/* Custom styles for Smart School Transport Safety System */
+
+:root {
+    --primary-blue: #2563eb;
+    --secondary-blue: #1e40af;
+    --accent-yellow: #facc15;
+    --soft-white: #f8fafc;
+    --dark-blue: #1e293b;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+.bg-soft-white {
+    background-color: var(--soft-white);
+}
+
+.text-primary-blue {
+    color: var(--primary-blue);
+}
+
+.bg-primary-blue {
+    background-color: var(--primary-blue);
+}
+
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+/* Map placeholder styles */
+.map-placeholder {
+    background: #e2e8f0;
+    position: relative;
+    overflow: hidden;
+}
+
+.map-placeholder::after {
+    content: "Live Map Placeholder";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* Navigation link underline animation */
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: var(--accent-yellow);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}

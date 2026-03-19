@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parent Dashboard | Smart School Transport Safety System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 font-inter">
+
+    <!-- Sidebar & Dashboard Container -->
+    <div class="flex min-h-screen">
+        <!-- Sidebar (Desktop) -->
+        <aside class="hidden md:flex flex-col w-64 bg-white shadow-xl">
+            <div class="p-6 border-b">
+                <div class="flex items-center">
+                    <div class="bg-primary-blue p-2 rounded-lg mr-3">
+                        <i class="fas fa-bus text-white text-lg"></i>
+                    </div>
+                    <span class="text-xl font-bold text-gray-800">SmartSchool</span>
+                </div>
+            </div>
+            <nav class="flex-1 p-6 space-y-4">
+                <a href="parent-dashboard.html" class="flex items-center p-3 text-primary-blue bg-blue-50 rounded-xl font-medium">
+                    <i class="fas fa-home mr-3"></i> Dashboard
+                </a>
+                <a href="#" class="flex items-center p-3 text-gray-500 hover:text-primary-blue hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-user-graduate mr-3"></i> Student Profile
+                </a>
+                <a href="#" class="flex items-center p-3 text-gray-500 hover:text-primary-blue hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-history mr-3"></i> Trip History
+                </a>
+                <a href="#" class="flex items-center p-3 text-gray-500 hover:text-primary-blue hover:bg-gray-50 rounded-xl transition">
+                    <i class="fas fa-cog mr-3"></i> Settings
+                </a>
+            </nav>
+            <div class="p-6 border-t">
+                <a href="login.html" class="flex items-center p-3 text-red-500 hover:bg-red-50 rounded-xl transition">
+                    <i class="fas fa-sign-out-alt mr-3"></i> Logout
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 flex flex-col min-h-screen overflow-hidden">
+            <!-- Header -->
+            <header class="bg-white p-6 shadow-sm flex items-center justify-between">
+                <h2 class="text-2xl font-bold text-gray-800">Parent Dashboard</h2>
+                <div class="flex items-center space-x-6">
+                    <button class="relative p-2 text-gray-400 hover:text-primary-blue transition">
+                        <i class="fas fa-bell text-xl"></i>
+                        <span class="absolute top-0 right-0 w-2 h-2 bg-red-500 rounded-full"></span>
+                    </button>
+                    <div class="flex items-center space-x-3 border-l pl-6">
+                        <img src="https://ui-avatars.com/api/?name=John+Doe&background=2563eb&color=fff" alt="User Avatar" class="w-10 h-10 rounded-full">
+                        <div>
+                            <p class="text-sm font-bold text-gray-900">John Doe</p>
+                            <p class="text-xs text-gray-500">Parent Account</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="flex-1 p-6 overflow-y-auto space-y-8 animate-on-scroll">
+                
+                <!-- Student Information Card -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-1 bg-white p-6 rounded-3xl shadow-sm border border-gray-100 flex items-center space-x-6">
+                        <div class="w-20 h-20 rounded-2xl bg-yellow-100 flex items-center justify-center">
+                            <i class="fas fa-user-graduate text-3xl text-yellow-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Alex Doe</h3>
+                            <p class="text-gray-500">Grade 5 - Section B</p>
+                            <p class="text-sm font-medium text-green-600 mt-2">
+                                <i class="fas fa-check-circle mr-1"></i> On Board
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Bus Arrival Card -->
+                    <div class="lg:col-span-1 bg-white p-6 rounded-3xl shadow-sm border border-gray-100 flex items-center space-x-6">
+                        <div class="w-20 h-20 rounded-2xl bg-blue-100 flex items-center justify-center">
+                            <i class="fas fa-clock text-3xl text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Arrival Time</h3>
+                            <p class="text-gray-500">Estimated Arrival:</p>
+                            <p class="text-2xl font-bold text-primary-blue">08:15 AM</p>
+                        </div>
+                    </div>
+
+                    <!-- Bus Number Card -->
+                    <div class="lg:col-span-1 bg-white p-6 rounded-3xl shadow-sm border border-gray-100 flex items-center space-x-6">
+                        <div class="w-20 h-20 rounded-2xl bg-green-100 flex items-center justify-center">
+                            <i class="fas fa-bus-alt text-3xl text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Bus ID</h3>
+                            <p class="text-gray-500">Route: North Campus</p>
+                            <p class="text-2xl font-bold text-gray-800">BUS-402</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Layout (Map + Notifications) -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Map Placeholder -->
+                    <div class="lg:col-span-2 bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden min-h-[450px] flex flex-col">
+                        <div class="p-6 border-b flex items-center justify-between">
+                            <h3 class="text-xl font-bold text-gray-900">Live Bus Location</h3>
+                            <span class="flex items-center text-sm text-green-600 bg-green-50 px-3 py-1 rounded-full font-medium">
+                                <span class="w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></span> Tracking Active
+                            </span>
+                        </div>
+                        <div class="flex-1 map-placeholder">
+                            <!-- In a real app, this is where the map would be integrated -->
+                        </div>
+                    </div>
+
+                    <!-- Notifications Panel -->
+                    <div class="lg:col-span-1 bg-white rounded-3xl shadow-sm border border-gray-100 flex flex-col">
+                        <div class="p-6 border-b">
+                            <h3 class="text-xl font-bold text-gray-900">Recent Notifications</h3>
+                        </div>
+                        <div class="p-6 space-y-6 flex-1">
+                            <!-- Notification 1 -->
+                            <div class="flex space-x-4">
+                                <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center shrink-0">
+                                    <i class="fas fa-bus text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-gray-900">Bus Started Trip</p>
+                                    <p class="text-xs text-gray-500">07:45 AM - Route North Campus</p>
+                                </div>
+                            </div>
+                            <!-- Notification 2 -->
+                            <div class="flex space-x-4">
+                                <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center shrink-0">
+                                    <i class="fas fa-user-check text-green-600"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-gray-900">Alex Boarded</p>
+                                    <p class="text-xs text-gray-500">08:02 AM - Sector 4 Point</p>
+                                </div>
+                            </div>
+                            <!-- Notification 3 -->
+                            <div class="flex space-x-4">
+                                <div class="w-10 h-10 rounded-full bg-yellow-100 flex items-center justify-center shrink-0">
+                                    <i class="fas fa-info-circle text-yellow-600"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-gray-900">Delay Warning</p>
+                                    <p class="text-xs text-gray-500">08:10 AM - Heavy Traffic</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 border-t text-center">
+                            <button class="text-primary-blue font-bold hover:underline">View All Notifications</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

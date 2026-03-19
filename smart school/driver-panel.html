@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Panel | Smart School Transport Safety System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 font-inter">
+
+    <!-- Sidebar & Dashboard Container -->
+    <div class="flex min-h-screen">
+        <!-- Sidebar (Desktop) -->
+        <aside class="hidden md:flex flex-col w-64 bg-dark-blue shadow-xl">
+            <div class="p-6 border-b border-gray-800">
+                <div class="flex items-center">
+                    <div class="bg-primary-blue p-2 rounded-lg mr-3">
+                        <i class="fas fa-bus text-white text-lg"></i>
+                    </div>
+                    <span class="text-xl font-bold text-blue tracking-tight">Driver Panel</span>
+                </div>
+            </div>
+            <nav class="flex-1 p-6 space-y-4">
+                <a href="driver-panel.html" class="flex items-center p-3 text-white bg-blue-600 rounded-xl font-medium">
+                    <i class="fas fa-home mr-3"></i> Home
+                </a>
+                <a href="#" class="flex items-center p-3 text-gray-400 hover:text-white hover:bg-gray-800 rounded-xl transition">
+                    <i class="fas fa-route mr-3"></i> Route
+                </a>
+                <a href="#" class="flex items-center p-3 text-gray-400 hover:text-white hover:bg-gray-800 rounded-xl transition">
+                    <i class="fas fa-users mr-3"></i> Student List
+                </a>
+                <a href="#" class="flex items-center p-3 text-gray-400 hover:text-white hover:bg-gray-800 rounded-xl transition">
+                    <i class="fas fa-cog mr-3"></i> Settings
+                </a>
+            </nav>
+            <div class="p-6 border-t border-gray-800">
+                <a href="login.html" class="flex items-center p-3 text-red-500 hover:bg-red-500 hover:text-white rounded-xl transition">
+                    <i class="fas fa-sign-out-alt mr-3"></i> Logout
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 flex flex-col min-h-screen overflow-hidden">
+            <!-- Header -->
+            <header class="bg-white p-6 shadow-sm flex items-center justify-between">
+                <h2 class="text-2xl font-bold text-gray-800">Current Trip Status</h2>
+                <div class="flex items-center space-x-6">
+                    <div class="flex items-center space-x-3">
+                        <img src="https://ui-avatars.com/api/?name=Michael+Smith&background=2563eb&color=fff" alt="Driver Avatar" class="w-10 h-10 rounded-full">
+                        <div>
+                            <p class="text-sm font-bold text-gray-900">Michael Smith</p>
+                            <p class="text-xs text-gray-500">Route 4 - North Campus</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="flex-1 p-6 overflow-y-auto space-y-8 animate-on-scroll">
+                
+                <!-- Trip Status Card -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 flex flex-col md:flex-row items-center justify-between">
+                    <div class="mb-6 md:mb-0">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Ready for Next Trip</h3>
+                        <p class="text-gray-500">Scheduled: 08:30 AM (School to Home)</p>
+                    </div>
+                    <button id="trip-btn" class="bg-blue-600 text-white px-10 py-4 rounded-2xl font-bold hover:bg-blue-700 transition flex items-center justify-center shadow-lg text-lg">
+                        <i class="fas fa-play mr-3"></i> Start Trip
+                    </button>
+                </div>
+
+                <!-- Main Layout (Map + Student List) -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Route Map Placeholder -->
+                    <div class="lg:col-span-2 bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden min-h-[450px] flex flex-col">
+                        <div class="p-6 border-b">
+                            <h3 class="text-xl font-bold text-gray-900">Route Map</h3>
+                        </div>
+                        <div class="flex-1 map-placeholder">
+                            <!-- In a real app, this is where the map would be integrated -->
+                        </div>
+                    </div>
+
+                    <!-- Student List Panel -->
+                    <div class="lg:col-span-1 bg-white rounded-3xl shadow-sm border border-gray-100 flex flex-col">
+                        <div class="p-6 border-b">
+                            <h3 class="text-xl font-bold text-gray-900">Student Pickup List</h3>
+                        </div>
+                        <div class="p-6 space-y-6 flex-1">
+                            <!-- Student 1 -->
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center shrink-0">
+                                        <i class="fas fa-user text-blue-600"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-gray-900">Alex Doe</p>
+                                        <p class="text-xs text-gray-500">Sector 4 Point</p>
+                                    </div>
+                                </div>
+                                <button class="text-primary-blue hover:text-green-600 transition"><i class="fas fa-check-circle text-xl"></i></button>
+                            </div>
+                            <!-- Student 2 -->
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-10 h-10 rounded-full bg-yellow-100 flex items-center justify-center shrink-0">
+                                        <i class="fas fa-user text-yellow-600"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-gray-900">Emma Watson</p>
+                                        <p class="text-xs text-gray-500">Oak Street</p>
+                                    </div>
+                                </div>
+                                <button class="text-gray-300 hover:text-green-600 transition"><i class="fas fa-check-circle text-xl"></i></button>
+                            </div>
+                            <!-- Student 3 -->
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center shrink-0">
+                                        <i class="fas fa-user text-green-600"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-gray-900">David Miller</p>
+                                        <p class="text-xs text-gray-500">Central Square</p>
+                                    </div>
+                                </div>
+                                <button class="text-gray-300 hover:text-green-600 transition"><i class="fas fa-check-circle text-xl"></i></button>
+                            </div>
+                        </div>
+                        <div class="p-6 border-t">
+                            <button class="w-full bg-red-50 text-red-600 font-bold py-3 rounded-xl hover:bg-red-100 transition">
+                                <i class="fas fa-exclamation-triangle mr-2"></i> Report Emergency
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
